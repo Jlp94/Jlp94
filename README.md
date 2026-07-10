@@ -14,7 +14,7 @@ Además, cuento con experiencia trabajando con un amplio abanico de tecnologías
 
 | **Backend** | **DevOps** | **Frontend** |
 | :---------: | :--------: | :----------: |
-| <img src="https://skillicons.dev/icons?i=spring,java,postgres,mongodb,mysql" alt="Backend Skills" /> | <img src="https://skillicons.dev/icons?i=docker,git" alt="DevOps Skills" /> | <img src="https://skillicons.dev/icons?i=angular,typescript,bootstrap,tailwind,rxjs,vitest,jest" alt="Frontend Skills" /> |
+| <img src="https://skillicons.dev/icons?i=spring,java,postgres,mongodb,mysql" alt="Backend Skills" /> | <img src="https://skillicons.dev/icons?i=docker,git" alt="DevOps Skills" /> | <img src="https://skillicons.dev/icons?i=angular,typescript,bootstrap,tailwind,rxjs,vitest" alt="Frontend Skills" /> |
 
 ## 📚 Actualmente Aprendiendo
 
@@ -27,12 +27,6 @@ Además, cuento con experiencia trabajando con un amplio abanico de tecnologías
 * 🏗️ **Arquitectura de Software:** Especializado en Arquitectura Hexagonal y Clean Architecture.
 * 🧠 **Metodologías:** Implementando Domain-Driven Design (DDD) para alinear el software con el negocio.
 * ✅ **Calidad:** Fiel creyente del código limpio (Clean Code) y las pruebas automatizadas.
-
-## 👀 Mis Estadísticas de GitHub
-
-| | |
-| :---: | :---: |
-| <img src="https://github-readme-stats.vercel.app/api?username=Jlp94&show_icons=true&theme=dark" width="100%" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jlp94&layout=compact&theme=dark" width="100%" alt="Top Langs" /> |
 
 ## Contacto
 
@@ -67,7 +61,7 @@ Additionally, I am experienced in working with a range of technologies and archi
 
 | **Backend** | **DevOps** | **Frontend** |
 | :---------: | :--------: | :----------: |
-| <img src="https://skillicons.dev/icons?i=spring,java,postgres,mongodb,mysql" alt="Backend Skills" /> | <img src="https://skillicons.dev/icons?i=docker,git" alt="DevOps Skills" /> | <img src="https://skillicons.dev/icons?i=angular,typescript,bootstrap,tailwind,rxjs,vitest,jest" alt="Frontend Skills" /> |
+| <img src="https://skillicons.dev/icons?i=spring,java,postgres,mongodb,mysql" alt="Backend Skills" /> | <img src="https://skillicons.dev/icons?i=docker,git" alt="DevOps Skills" /> | <img src="https://skillicons.dev/icons?i=angular,typescript,bootstrap,tailwind,rxjs,vitest" alt="Frontend Skills" /> |
 
 ## 📚 Actively Learning
 
@@ -80,12 +74,6 @@ Additionally, I am experienced in working with a range of technologies and archi
 * 🏗️ **Software Architecture:** Specialized in Hexagonal Architecture and Clean Architecture.
 * 🧠 **Methodologies:** Implementing Domain-Driven Design (DDD) to align software with business goals.
 * ✅ **Quality:** True believer in Clean Code and automated testing.
-
-## 👀 My GitHub Stats
-
-| | |
-| :---: | :---: |
-| <img src="https://github-readme-stats.vercel.app/api?username=Jlp94&show_icons=true&theme=dark" width="100%" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jlp94&layout=compact&theme=dark" width="100%" alt="Top Langs" /> |
 
 ## Contact Me
 
