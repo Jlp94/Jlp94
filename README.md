@@ -30,10 +30,9 @@ Además, cuento con experiencia trabajando con un amplio abanico de tecnologías
 
 ## 👀 Mis Estadísticas de GitHub
 
-<div align="center" style="display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 10px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jlp94&show_icons=true&theme=dark" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jlp94&layout=compact&theme=dark" width="48%" alt="Top Langs" />
-</div>
+| | |
+| :---: | :---: |
+| <img src="https://github-readme-stats.vercel.app/api?username=Jlp94&show_icons=true&theme=dark" width="100%" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jlp94&layout=compact&theme=dark" width="100%" alt="Top Langs" /> |
 
 ## Contacto
 
@@ -84,10 +83,9 @@ Additionally, I am experienced in working with a range of technologies and archi
 
 ## 👀 My GitHub Stats
 
-<div align="center" style="display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 10px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jlp94&show_icons=true&theme=dark" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jlp94&layout=compact&theme=dark" width="48%" alt="Top Langs" />
-</div>
+| | |
+| :---: | :---: |
+| <img src="https://github-readme-stats.vercel.app/api?username=Jlp94&show_icons=true&theme=dark" width="100%" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jlp94&layout=compact&theme=dark" width="100%" alt="Top Langs" /> |
 
 ## Contact Me
 
