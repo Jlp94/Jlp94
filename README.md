@@ -45,10 +45,10 @@ Además, cuento con experiencia trabajando con un amplio abanico de tecnologías
     <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
   </a>
   <a href="https://joseluisprieto.is-a.dev/" target="_blank">
-    <img src="imgs/portfolio.png" width="50" alt="Portfolio" />
+    <img src="img/portfolio.png" width="50" alt="Portfolio" />
   </a>
   <a href="https://github.com/Jlp94/mi-portfolio/blob/main/public/cv/CvJoseLuisPrieto2026.pdf" target="_blank">
-    <img src="imgs/cv.png" width="50" alt="Cv" />
+    <img src="img/cv.png" width="50" alt="Cv" />
   </a>
 </div>
 
@@ -99,9 +99,9 @@ Additionally, I am experienced in working with a range of technologies and archi
     <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
   </a>
   <a href="https://joseluisprieto.is-a.dev/" target="_blank">
-    <img src="imgs/portfolio.png" width="50" alt="Portfolio" />
+    <img src="img/portfolio.png" width="50" alt="Portfolio" />
   </a>
   <a href="https://github.com/Jlp94/mi-portfolio/blob/main/public/cv/CvJoseLuisPrieto2026.pdf" target="_blank">
-    <img src="imgs/cv.png" width="50" alt="Cv" />
+    <img src="img/cv.png" width="50" alt="Cv" />
   </a>
 </div>
