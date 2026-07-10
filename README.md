@@ -14,7 +14,7 @@ Además, cuento con experiencia trabajando con un amplio abanico de tecnologías
 
 | **Backend** | **DevOps** | **Frontend** |
 | :---------: | :--------: | :----------: |
-| <img src="https://skillicons.dev/icons?i=spring,java,postgres,mongodb,mysql" alt="Backend Skills" /> | <img src="https://skillicons.dev/icons?i=docker,git" alt="DevOps Skills" /> | <img src="https://skillicons.dev/icons?i=angular,typescript,bootstrap,tailwind,rxjs,vitest" alt="Frontend Skills" /> |
+| <img src="https://skillicons.dev/icons?i=spring,java,postgres,mongodb,mysql" alt="Backend Skills" /> | <img src="https://skillicons.dev/icons?i=docker,git,azure,nginx" alt="DevOps Skills" /> | <img src="https://skillicons.dev/icons?i=angular,typescript,html,css,sass,bootstrap,tailwind,rxjs,vitest" alt="Frontend Skills" /> |
 
 ## 📚 Actualmente Aprendiendo
 
@@ -61,7 +61,7 @@ Additionally, I am experienced in working with a range of technologies and archi
 
 | **Backend** | **DevOps** | **Frontend** |
 | :---------: | :--------: | :----------: |
-| <img src="https://skillicons.dev/icons?i=spring,java,postgres,mongodb,mysql" alt="Backend Skills" /> | <img src="https://skillicons.dev/icons?i=docker,git" alt="DevOps Skills" /> | <img src="https://skillicons.dev/icons?i=angular,typescript,bootstrap,tailwind,rxjs,vitest" alt="Frontend Skills" /> |
+| <img src="https://skillicons.dev/icons?i=spring,java,postgres,mongodb,mysql" alt="Backend Skills" /> | <img src="https://skillicons.dev/icons?i=docker,git,azure,nginx" alt="DevOps Skills" /> | <img src="https://skillicons.dev/icons?i=angular,typescript,html,css,sass,bootstrap,tailwind,rxjs,vitest" alt="Frontend Skills" /> |
 
 ## 📚 Actively Learning
 
