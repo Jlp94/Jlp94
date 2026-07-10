@@ -1,4 +1,4 @@
-# Jose Luis - Full-Stack Developer Specializing in Architecture and Clean Code
+# Jose Luis - Desarrollador Full-Stack Especializado en Arquitectura DDD
 
 Soy Jose Luis, un Desarrollador Full-Stack con un fuerte enfoque en la construcción de arquitecturas de software robustas y escalables. Con una base sólida en ingeniería y pasión por la calidad del código, me centro en entregar soluciones de alto valor siguiendo los principios de Clean Code y Diseño Guiado por el Dominio (DDD).
 
